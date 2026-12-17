@@ -1,5 +1,5 @@
 /* app.js - Logic giao diện EHS Legal & Incident Monitor. Chữ giao diện nằm trong i18n.js. */
-/* global CONFIG, I18N */
+/* global I18N */
 (function () {
   "use strict";
 
@@ -18,8 +18,7 @@
       trends: { q: "", lv: "all", time: "all" },
       accidents: { q: "", lv: "all", time: "all" },
       incidents: { q: "", lv: "all", time: "all" }
-    },
-    chat: { messages: [], busy: false, lastSend: 0 }
+    }
   };
   if (!I18N[state.lang]) state.lang = "vi";
 
@@ -267,7 +266,6 @@
     applyI18n();
     renderMeta();
     renderTable();
-    renderChatStatic();
   }
 
   // ------------------------------------------------------------ xuất CSV
@@ -302,84 +300,6 @@
     a.download = state.tab + "_" + new Date().toISOString().slice(0, 10) + ".csv";
     a.click();
     URL.revokeObjectURL(a.href);
-  }
-
-  // ------------------------------------------------------------ chat
-  function renderChatStatic() {
-    // câu hỏi gợi ý theo ngôn ngữ
-    var box = document.getElementById("chatSuggestions");
-    box.innerHTML = "";
-    I18N[state.lang].chat_suggested.forEach(function (q) {
-      var b = document.createElement("button");
-      b.type = "button";
-      b.className = "chip";
-      b.textContent = q;
-      b.addEventListener("click", function () {
-        document.getElementById("chatText").value = q;
-        document.getElementById("chatForm").dispatchEvent(new Event("submit"));
-      });
-      box.appendChild(b);
-    });
-    renderChatMessages();
-  }
-
-  function renderChatMessages() {
-    var box = document.getElementById("chatMessages");
-    if (!state.chat.messages.length) {
-      box.innerHTML = '<div class="bubble bubble-bot">' + esc(t("chat_hello")) + "</div>";
-      return;
-    }
-    box.innerHTML = state.chat.messages.map(function (m) {
-      var cls = m.role === "user" ? "bubble bubble-user" : "bubble bubble-bot";
-      var body = m.role === "user" ? esc(m.content) : linkify(m.content);
-      return '<div class="' + cls + '">' + body + "</div>";
-    }).join("");
-    box.scrollTop = box.scrollHeight;
-  }
-
-  function chatSend(question) {
-    var trimmed = question.trim();
-    if (!trimmed || state.chat.busy) return;
-    var nowMs = Date.now();
-    if (nowMs - state.chat.lastSend < CONFIG.CHAT_COOLDOWN_MS) {
-      state.chat.messages.push({ role: "assistant", content: t("chat_too_fast") });
-      renderChatMessages();
-      return;
-    }
-    if (trimmed.length > CONFIG.MAX_QUESTION_LENGTH) {
-      trimmed = trimmed.slice(0, CONFIG.MAX_QUESTION_LENGTH);
-    }
-    state.chat.lastSend = nowMs;
-    state.chat.busy = true;
-    document.getElementById("chatSendBtn").disabled = true;
-    state.chat.messages.push({ role: "user", content: trimmed });
-    state.chat.messages.push({ role: "assistant", content: t("chat_thinking") });
-    renderChatMessages();
-
-    var history = state.chat.messages
-      .filter(function (m) { return m.role === "user" || m.content !== t("chat_thinking"); })
-      .slice(-CONFIG.HISTORY_LENGTH - 1, -1)
-      .map(function (m) { return { role: m.role, content: m.content }; });
-
-    fetch(CONFIG.WORKER_URL.replace(/\/+$/, "") + "/chat", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ question: trimmed, lang: state.lang, history: history })
-    }).then(function (r) {
-      if (!r.ok) throw new Error("HTTP " + r.status);
-      return r.json();
-    }).then(function (j) {
-      // bỏ bubble "đang tìm"
-      state.chat.messages = state.chat.messages.filter(function (m) { return m.content !== t("chat_thinking"); });
-      state.chat.messages.push({ role: "assistant", content: (j && j.reply) || t("chat_error") });
-    }).catch(function () {
-      state.chat.messages = state.chat.messages.filter(function (m) { return m.content !== t("chat_thinking"); });
-      state.chat.messages.push({ role: "assistant", content: t("chat_error") });
-    }).finally(function () {
-      state.chat.busy = false;
-      document.getElementById("chatSendBtn").disabled = false;
-      renderChatMessages();
-    });
   }
 
   // ------------------------------------------------------------ sự kiện
@@ -423,17 +343,6 @@
     renderTable();
   });
   document.getElementById("exportBtn").addEventListener("click", exportCsv);
-
-  document.getElementById("chatForm").addEventListener("submit", function (e) {
-    e.preventDefault();
-    var box = document.getElementById("chatText");
-    chatSend(box.value);
-    box.value = "";
-  });
-  document.getElementById("clearChatBtn").addEventListener("click", function () {
-    state.chat.messages = [];
-    renderChatMessages();
-  });
 
   // ------------------------------------------------------------ khởi động
   loadData().then(renderAll);

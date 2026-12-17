@@ -28,19 +28,6 @@ const I18N = {
     no_data: "Chưa có dữ liệu tuần này.",
     du_lieu_mau: "Dữ liệu mẫu",
     vi_original: "(bản gốc tiếng Việt)",
-    chat_title: "Trợ lý EHS",
-    chat_clear: "Xóa trò chuyện",
-    chat_placeholder: "Nhập câu hỏi về dữ liệu EHS...",
-    chat_send: "Gửi",
-    chat_error: "Không gửi được câu hỏi. Vui lòng thử lại sau.",
-    chat_too_fast: "Bạn đang gửi quá nhanh, vui lòng chờ giây lát.",
-    chat_thinking: "Đang tìm trong dữ liệu...",
-    chat_hello: "Xin chào! Tôi trả lời dựa trên dữ liệu trong hệ thống (văn bản pháp luật, xu hướng EHS, tai nạn lao động, sự cố). Hãy đặt câu hỏi hoặc chọn câu hỏi gợi ý bên dưới.",
-    chat_suggested: [
-      "Tuần này có luật nào ảnh hưởng đến hóa chất?",
-      "Tóm tắt các vụ cháy nổ gần đây",
-      "Có văn bản mới nào về chất thải không?"
-    ],
     linh_vuc_labels: {
       moi_truong: "Môi trường", an_toan_lao_dong: "An toàn lao động",
       hoa_chat: "Hóa chất", pccc: "Phòng cháy chữa cháy",
@@ -83,19 +70,6 @@ const I18N = {
     no_data: "이번 주 데이터가 없습니다.",
     du_lieu_mau: "샘플 데이터",
     vi_original: "(베트남어 원문)",
-    chat_title: "EHS 어시스턴트",
-    chat_clear: "대화 지우기",
-    chat_placeholder: "EHS 데이터에 대해 질문하세요...",
-    chat_send: "전송",
-    chat_error: "질문을 보낼 수 없습니다. 잠시 후 다시 시도하십시오.",
-    chat_too_fast: "전송이 너무 빠릅니다. 잠시 기다려 주십시오.",
-    chat_thinking: "데이터를 검색하는 중...",
-    chat_hello: "안녕하세요! 시스템 데이터(법규, EHS 동향, 산업재해, 사고)를 기반으로 답변합니다. 질문을 입력하거나 아래 추천 질문을 선택하세요.",
-    chat_suggested: [
-      "이번 주 화학 관련 법규가 있나요?",
-      "최근 화재·폭발 사고 요약",
-      "폐기물 관련 새 법규가 있나요?"
-    ],
     linh_vuc_labels: {
       moi_truong: "환경", an_toan_lao_dong: "산업안전",
       hoa_chat: "화학", pccc: "소방",
@@ -138,19 +112,6 @@ const I18N = {
     no_data: "No data this week.",
     du_lieu_mau: "Sample data",
     vi_original: "(Vietnamese original)",
-    chat_title: "EHS Assistant",
-    chat_clear: "Clear chat",
-    chat_placeholder: "Ask about EHS data...",
-    chat_send: "Send",
-    chat_error: "Could not send the question. Please try again later.",
-    chat_too_fast: "Sending too fast, please wait a moment.",
-    chat_thinking: "Searching the data...",
-    chat_hello: "Hello! I answer based only on data in this system (legal documents, EHS trends, occupational accidents, incidents). Ask a question or pick a suggested one below.",
-    chat_suggested: [
-      "Any chemical-related laws this week?",
-      "Summarize recent fire and explosion incidents",
-      "Any new regulations on waste?"
-    ],
     linh_vuc_labels: {
       moi_truong: "Environment", an_toan_lao_dong: "Occupational safety",
       hoa_chat: "Chemicals", pccc: "Fire prevention",

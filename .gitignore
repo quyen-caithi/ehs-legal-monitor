@@ -7,10 +7,6 @@ __pycache__/
 .env
 *.key
 
-# Node / wrangler
-node_modules/
-.wrangler/
-
 # Log cục bộ
 scraper/scraper.log
 
