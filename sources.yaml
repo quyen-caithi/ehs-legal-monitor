@@ -17,11 +17,11 @@ nguon:
   # ---------------------------------------------------------------- VIỆT NAM
   - ten: "Công báo điện tử - Chính phủ"
     url: "https://congbao.chinhphu.vn/"
-    loai: rss
+    loai: khong_dung
     rss_url: "https://congbao.chinhphu.vn/home.rss"
     nhom: [legal]
     selector: "TBD khi làm scraper"
-    ghi_chu: "HTTP 200, RSS home.rss hợp lệ NHƯNG TRỐNG 0 item từ phía site (16/12/2026) - chờ quyết định phương án thay thế"
+    ghi_chu: "BO NGUON (quyet dinh 17/12/2026): RSS home.rss hop le nhung TRONG 0 item tu phia site - thay the bang vanban.chinhphu.vn (cung nhom legal, 164 muc)"
 
   - ten: "Cổng thông tin điện tử Chính phủ - Văn bản"
     url: "https://vanban.chinhphu.vn/"
