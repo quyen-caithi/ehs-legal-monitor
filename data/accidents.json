@@ -1,0 +1,55 @@
+{
+  "ghi_chu": "DU LIEU MAU ban dau de chay thu giao dien - se duoc thay the khi scraper chay that hang tuan",
+  "cap_nhat_lan_cuoi": "2026-12-16T07:00:00+07:00",
+  "nguon_loi": [],
+  "muc": [
+    {
+      "id": "accidents-mau-001",
+      "mau": true,
+      "ngay": "2026-12-12",
+      "dia_diem": "Khu công nghiệp tại tỉnh miền Bắc (dữ liệu mẫu)",
+      "nganh": "Chế biến gỗ",
+      "thiet_hai": {
+        "vi": "1 lao động tử vong do bị cuốn vào máy bào four-side.",
+        "ko": "4면 절삭기에 말려 들어가 근로자 1명이 사망했다.",
+        "en": "One worker died after being caught in a four-side planer machine."
+      },
+      "nguyen_so_bo": {
+        "vi": "Không lắp chụp bảo vệ động cơ truyền động; thao tác khi máy đang chạy.",
+        "ko": "구동부 안전 덮개 미장착, 기기 가동 중 작업 수행.",
+        "en": "Missing guard on the drive unit; intervention while the machine was running."
+      },
+      "bai_hoc": {
+        "vi": "Kiểm tra chụp bảo vệ trước mỗi ca; khóa cô lập năng lượng (LOTO) trước khi xử lý sự cố máy.",
+        "ko": "교대 전 안전 덮개 점검, 설비 조치 전 에너지 차단(LOTO) 시행.",
+        "en": "Check guards before each shift; apply lockout-tagout before machine intervention."
+      },
+      "link_goc": "https://atld.bando.com.vn/mau-1",
+      "ngay_thu_thap": "2026-12-16"
+    },
+    {
+      "id": "accidents-mau-002",
+      "mau": true,
+      "ngay": "2026-12-05",
+      "dia_diem": "Nhà máy dệt nhuộm tại khu công nghiệp miền Nam (dữ liệu mẫu)",
+      "nganh": "Dệt nhuộm",
+      "thiet_hai": {
+        "vi": "2 lao động bị thương nhẹ do ngã từ giàn giáo cao 3 m.",
+        "ko": "3m 비계에서 추락해 근로자 2명이 경상을 입었다.",
+        "en": "Two workers suffered minor injuries falling from a 3 m scaffold."
+      },
+      "nguyen_so_bo": {
+        "vi": "Không đeo dây an toàn toàn thân; giàn giáo không có lan can chống ngã.",
+        "ko": "전신 안전벨트 미착용, 비계 낙방 방지 난간 미설치.",
+        "en": "Full-body harness not worn; scaffold lacked fall-protection guardrails."
+      },
+      "bai_hoc": {
+        "vi": "Bắt buộc đeo dây an toàn khi làm việc trên cao từ 2 m; kiểm tra giàn giáo trước ca làm việc.",
+        "ko": "2m 이상 고소작업 시 안전벨트 착용 의무화, 교대 전 비계 점검.",
+        "en": "Mandatory harness use for work above 2 m; inspect scaffolds before each shift."
+      },
+      "link_goc": "https://atld.bando.com.vn/mau-2",
+      "ngay_thu_thap": "2026-12-16"
+    }
+  ]
+}

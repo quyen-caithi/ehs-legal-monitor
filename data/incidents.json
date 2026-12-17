@@ -1,0 +1,65 @@
+{
+  "ghi_chu": "DU LIEU MAU ban dau de chay thu giao dien - se duoc thay the khi scraper chay that hang tuan",
+  "cap_nhat_lan_cuoi": "2026-12-16T07:00:00+07:00",
+  "nguon_loi": [],
+  "muc": [
+    {
+      "id": "incidents-mau-001",
+      "mau": true,
+      "ngay": "2026-12-10",
+      "dia_diem": "Kho hóa chất tại KCN tỉnh miền Bắc (dữ liệu mẫu)",
+      "loai": "chay_no",
+      "mo_ta": {
+        "vi": "Cháy kho nguyên liệu hóa chất, thiệt hại khoảng 500 m² sàn kho, không có người bị nạn.",
+        "ko": "화학 원자재 창고 화재로 약 500㎡ 창고 바닥이 소손되었으며, 인명 피해는 없었다.",
+        "en": "Fire in a chemical raw-material warehouse; about 500 m² of floor area damaged, no casualties."
+      },
+      "muc_do": {
+        "vi": "Mức độ nghiêm trọng trung bình - thiệt hại tài sản, không có thương vong.",
+        "ko": "중간 수준 - 재산 피해 발생, 인명 피해 없음.",
+        "en": "Moderate severity - property damage, no casualties."
+      },
+      "nguyen_so_bo": {
+        "vi": "Nghi vấn chập điện hệ thống chiếu sáng khu vực kệ chứa dung môi dễ cháy.",
+        "ko": "인화성 용제 보관 선반 구역 조명의 합단 의심.",
+        "en": "Suspected electrical short circuit in the lighting of the flammable solvent storage rack area."
+      },
+      "bai_hoc": {
+        "vi": "Thiết bị điện khu vực chứa dung môi phải đạt chuẩn chống nổ; rà soát vật liệu dễ cháy gần nguồn nhiệt.",
+        "ko": "용제 보관 구역의 전기설비는 방폭 규격을 충족해야 하며, 발열원 인화성 물질 배치를 재점검해야 한다.",
+        "en": "Electrical equipment in solvent storage areas must meet explosion-proof standards; review flammable materials near heat sources."
+      },
+      "link_goc": "https://www.bocongan.gov.vn/mau-1",
+      "ngay_thu_thap": "2026-12-16"
+    },
+    {
+      "id": "incidents-mau-002",
+      "mau": true,
+      "ngay": "2026-12-02",
+      "dia_diem": "Nhà máy dệt nhuộm dọc sông tại tỉnh miền Nam (dữ liệu mẫu)",
+      "loai": "moi_truong",
+      "mo_ta": {
+        "vi": "Sự cố tràn khoảng 20 m³ dung dịch nhuộm ra mương tiếp nhận nước thải gần sông, được khử nhiễm trong ngày.",
+        "ko": "염색액 약 20㎥가 하천 인근 배수로로 유출되어 당일 내 오염 정화가 이루어졌다.",
+        "en": "Spill of about 20 m³ of dye solution into a drainage canal near a river; decontaminated within the day."
+      },
+      "muc_do": {
+        "vi": "Nhẹ - kiểm soát trong ngày, chưa ghi nhận ô nhiễm ra sông.",
+        "ko": "경미 - 당일 통제 완료, 하천 오염은 확인되지 않음.",
+        "en": "Minor - contained the same day, no river contamination recorded."
+      },
+      "nguyen_so_bo": {
+        "vi": "Vỡ van bơm chuyển pha do bảo trì không theo lịch.",
+        "ko": "정기 정비 미이행으로 인한 이송 펌프 밸브 파손.",
+        "en": "Transfer pump valve failure due to missed maintenance schedule."
+      },
+      "bai_hoc": {
+        "vi": "Thực hiện bảo trì phòng ngừa đúng lịch; có bồn chứa tràn (containment) cho khu vực bơm chuyển pha.",
+        "ko": "예방정비 일정 준수, 이송 펌프 구역에 누유 방지용 집수시설 설치.",
+        "en": "Follow preventive maintenance schedules; provide spill containment at pump transfer areas."
+      },
+      "link_goc": "https://vea.mae.gov.vn/mau-1",
+      "ngay_thu_thap": "2026-12-16"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EHS Legal & Incident Monitor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Be+Vietnam+Pro:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand" data-i18n="app_title"></div>
+    <div class="lang-switch" id="langSwitch" role="group" aria-label="Language">
+      <button type="button" data-lang="vi" class="lang-btn">VI</button>
+      <button type="button" data-lang="ko" class="lang-btn">KO</button>
+      <button type="button" data-lang="en" class="lang-btn">EN</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <!-- ================= TRÁI: 4 tab dữ liệu ================= -->
+    <section class="left-panel">
+      <div class="meta-bar">
+        <div id="lastUpdate" class="last-update"></div>
+        <div class="disclaimer" data-i18n="ai_disclaimer"></div>
+        <div id="sourceAlerts" class="source-alerts"></div>
+      </div>
+
+      <nav class="tabs" id="tabs">
+        <button type="button" class="tab-btn active" data-tab="legal" data-i18n="tab_legal"></button>
+        <button type="button" class="tab-btn" data-tab="trends" data-i18n="tab_trends"></button>
+        <button type="button" class="tab-btn" data-tab="accidents" data-i18n="tab_accidents"></button>
+        <button type="button" class="tab-btn" data-tab="incidents" data-i18n="tab_incidents"></button>
+      </nav>
+
+      <div class="toolbar">
+        <input type="search" id="searchBox" class="search-box" data-i18n-placeholder="search_placeholder">
+        <select id="linhVucFilter" class="filter-select" data-i18n-title="filter_linh_vuc">
+          <option value="all"></option>
+        </select>
+        <select id="timeFilter" class="filter-select" data-i18n-title="filter_time">
+          <option value="all"></option>
+          <option value="week"></option>
+          <option value="month"></option>
+          <option value="m3"></option>
+          <option value="m12"></option>
+        </select>
+        <button type="button" id="sortBtn" class="btn" data-i18n="sort_desc"></button>
+        <button type="button" id="exportBtn" class="btn btn-primary" data-i18n="export_csv"></button>
+      </div>
+
+      <div class="table-wrap">
+        <table id="dataTable"><thead></thead><tbody></tbody></table>
+        <div id="noData" class="no-data" hidden></div>
+      </div>
+    </section>
+
+    <!-- ================= PHẢI: chat ================= -->
+    <aside class="chat-panel">
+      <div class="chat-header">
+        <span data-i18n="chat_title"></span>
+        <button type="button" id="clearChatBtn" class="btn btn-small" data-i18n="chat_clear"></button>
+      </div>
+      <div class="chat-messages" id="chatMessages"></div>
+      <div class="chat-suggestions" id="chatSuggestions"></div>
+      <form class="chat-input" id="chatForm">
+        <textarea id="chatText" rows="2" maxlength="500" data-i18n-placeholder="chat_placeholder"></textarea>
+        <button type="submit" class="btn btn-primary" id="chatSendBtn" data-i18n="chat_send"></button>
+      </form>
+    </aside>
+  </main>
+
+  <script src="config.js?v=2"></script>
+  <script src="i18n.js?v=2"></script>
+  <script src="app.js?v=2"></script>
+</body>
+</html>

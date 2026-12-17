@@ -1,0 +1,49 @@
+{
+  "ghi_chu": "DU LIEU MAU ban dau de chay thu giao dien - se duoc thay the khi scraper chay that hang tuan",
+  "cap_nhat_lan_cuoi": "2026-12-16T07:00:00+07:00",
+  "nguon_loi": [],
+  "muc": [
+    {
+      "id": "trends-mau-001",
+      "mau": true,
+      "tieu_de": "Dự thảo sửa đổi quy định về quản lý chất thải công nghiệp - lấy ý kiến đến 01/2027 (DỮ LIỆU MẪU)",
+      "mo_ta": {
+        "vi": "Bộ đang soạn thảo sửa đổi về phân loại chất thải công nghiệp tại nguồn, dự kiến yêu cầu doanh nghiệp lắp đặt cân điện tử kết nối trực tiếp cơ quan quản lý.",
+        "ko": "당국은 발생원에서의 산업폐기물 분류 규정 개정안을 마련 중이며, 기업이 관리기관과 직접 연결되는 전자 저울을 설치하도록 요구할 예정이다.",
+        "en": "The ministry is drafting amendments on industrial waste classification at source, expected to require enterprises to install electronic scales connected directly to regulators."
+      },
+      "moc_thoi_gian": "Dự kiến lấy ý kiến đến tháng 01/2027",
+      "linh_vuc": ["chat_thai", "moi_truong"],
+      "link_goc": "https://vea.mae.gov.vn/mau-trend-1",
+      "ngay_thu_thap": "2026-12-16"
+    },
+    {
+      "id": "trends-mau-002",
+      "mau": true,
+      "tieu_de": "Xu hướng yêu cầu báo cáo phát thải Scope 1-2 trong chuỗi cung ứng toàn cầu (DỮ LIỆU MẪU)",
+      "mo_ta": {
+        "vi": "Nhiều tập đoàn mua hàng bắt đầu yêu cầu nhà cung cấp công bố phát thải Scope 1 và Scope 2 theo GHG Protocol như điều kiện đánh giá nhà cung cấp.",
+        "ko": "글로벌 바잉 그룹들이 공급업체 평가 조건으로 GHG 프로토콜에 따른 Scope 1·2 배출량 공개를 요구하기 시작했다.",
+        "en": "Global buying groups have started requiring suppliers to disclose Scope 1 and Scope 2 emissions under the GHG Protocol as a supplier evaluation condition."
+      },
+      "moc_thoi_gian": "Xu hướng lan rộng trong 2026-2028",
+      "linh_vuc": ["moi_truong", "khi_thai"],
+      "link_goc": "https://ghgprotocol.org/",
+      "ngay_thu_thap": "2026-12-16"
+    },
+    {
+      "id": "trends-mau-003",
+      "mau": true,
+      "tieu_de": "Dự thảo tăng yêu cầu huấn luyện an toàn lao động định kỳ (DỮ LIỆU MẪU)",
+      "mo_ta": {
+        "vi": "Dự thảo hướng dẫn Luật AT-VSLĐ tăng tần suất huấn luyện lại cho công việc có yêu cầu nghiêm ngặt về an toàn, bổ sung nội dung ứng phó khẩn cấp hóa chất.",
+        "ko": "산업안전보건법 시행령 개정안은 고위험 작업 대상 재교육 주기를 단축하고, 화학물질 비상대응 교육 내용을 추가한다.",
+        "en": "A draft guidance under the OSH Law shortens retraining intervals for high-risk work and adds chemical emergency response content."
+      },
+      "moc_thoi_gian": "Dự kiến ban hành 2027",
+      "linh_vuc": ["an_toan_lao_dong", "hoa_chat"],
+      "link_goc": "https://www.ilo.org/topics-and-sectors/safety-and-health-work",
+      "ngay_thu_thap": "2026-12-16"
+    }
+  ]
+}

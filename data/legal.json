@@ -1,0 +1,95 @@
+{
+  "ghi_chu": "DU LIEU MAU ban dau de chay thu giao dien - se duoc thay the khi scraper chay that hang tuan",
+  "cap_nhat_lan_cuoi": "2026-12-16T07:00:00+07:00",
+  "nguon_loi": [],
+  "muc": [
+    {
+      "id": "legal-mau-001",
+      "mau": true,
+      "ten_van_ban": "Thông tư mẫu 12/2026/TT-BCT quy định về quản lý hóa chất công nghiệp (DỮ LIỆU MẪU)",
+      "so_hieu": "12/2026/TT-BCT",
+      "co_quan_ban_hanh": "Bộ Công Thương",
+      "ngay_ban_hanh": "2026-12-14",
+      "ngay_hieu_luc": "2027-02-01",
+      "linh_vuc": ["hoa_chat"],
+      "tom_tat": {
+        "vi": "Thông tư quy định danh mục hóa chất phải kê khai và quy trình đánh giá an toàn khi lưu trữ trên 5 tấn. Bổ sung yêu cầu bản đồ phân bố hóa chất tại kho.",
+        "ko": "이 고시는 신고 대상 산업용 화학물질 목록과 5톤 초과 보관 시 안전 평가 절차를 규정한다. 창고 내 화학물질 분포도 제출 요건이 추가되었다.",
+        "en": "The circular specifies the list of industrial chemicals subject to declaration and safety assessment procedures for storage above 5 tonnes. It adds a requirement for a chemical distribution map at warehouses."
+      },
+      "anh_huong_vendor": {
+        "vi": "Vendor sử dụng hoặc lưu trữ hóa chất trên 5 tấn phải cập nhật hồ sơ an toàn và bản đồ kho trước ngày hiệu lực.",
+        "ko": "5톤 이상 화학물질을 사용하거나 보관하는 공급업체는 시행일 전에 안전 서류와 창고 분포도를 업데이트해야 한다.",
+        "en": "Vendors using or storing more than 5 tonnes of chemicals must update safety documentation and warehouse maps before the effective date."
+      },
+      "link_goc": "https://vanban.chinhphu.vn/mau",
+      "ngay_thu_thap": "2026-12-16"
+    },
+    {
+      "id": "legal-mau-002",
+      "mau": true,
+      "ten_van_ban": "Nghị định mẫu 98/2026/NĐ-CP sửa đổi quy định về phòng cháy và chữa cháy (DỮ LIỆU MẪU)",
+      "so_hieu": "98/2026/NĐ-CP",
+      "co_quan_ban_hanh": "Chính phủ",
+      "ngay_ban_hanh": "2026-12-08",
+      "ngay_hieu_luc": "2027-01-15",
+      "linh_vuc": ["pccc"],
+      "tom_tat": {
+        "vi": "Sửa đổi điều kiện nghiệm thu PCCC đối với nhà xưởng diện tích trên 1.000 m². Bổ sung quy định về hệ thống báo cháy tự động kết nối trung tâm cảnh báo tỉnh.",
+        "ko": "1,000㎡ 초과 공장에 대한 소방 검수 조건을 개정한다. 성 단위 화재 경보 센터와 연결되는 자동 화재감지 시스템 규정이 추가되었다.",
+        "en": "Amends fire acceptance conditions for factories larger than 1,000 m². Adds provisions for automatic fire alarm systems connected to provincial warning centers."
+      },
+      "anh_huong_vendor": {
+        "vi": "Vendor có nhà xưởng mới xây hoặc cải tạo phải rà soát lại điều kiện nghiệm thu PCCC theo quy định mới.",
+        "ko": "신축 또는 개축 공장이 있는 공급업체는 개정된 소방 검수 조건을 재검토해야 한다.",
+        "en": "Vendors with newly built or renovated factories must review fire acceptance conditions under the new rules."
+      },
+      "link_goc": "https://vanban.chinhphu.vn/mau-2",
+      "ngay_thu_thap": "2026-12-16"
+    },
+    {
+      "id": "legal-mau-003",
+      "mau": true,
+      "ten_van_ban": "Luật Bảo vệ môi trường số 72/2020/QH14",
+      "so_hieu": "72/2020/QH14",
+      "co_quan_ban_hanh": "Quốc hội",
+      "ngay_ban_hanh": "2020-11-17",
+      "ngay_hieu_luc": "2022-01-01",
+      "linh_vuc": ["moi_truong", "chat_thai"],
+      "tom_tat": {
+        "vi": "Luật nền tảng về bảo vệ môi trường, quy định trách nhiệm mở rộng của nhà sản xuất, giấy phép môi trường và quản lý chất thải theo nguồn phát sinh.",
+        "ko": "환경보호에 관한 기본법으로, 생산자 책임 확대, 환경허가 및 발생원별 폐기물 관리를 규정한다.",
+        "en": "The foundational law on environmental protection, covering extended producer responsibility, environmental permits, and waste management by source."
+      },
+      "anh_huong_vendor": {
+        "vi": "Vendor phải có giấy phép môi trường và báo cáo giám sát định kỳ theo quy mô hoạt động.",
+        "ko": "공급업체는 활동 규모에 따라 환경허가 및 정기 모니터링 보고서를 보유해야 한다.",
+        "en": "Vendors must hold environmental permits and submit periodic monitoring reports according to their scale of operation."
+      },
+      "link_goc": "https://vanban.chinhphu.vn/?pageid=27160&id=505815",
+      "ngay_thu_thap": "2026-12-16"
+    },
+    {
+      "id": "legal-mau-004",
+      "mau": true,
+      "ten_van_ban": "Nghị định 113/2017/NĐ-CP quy định về hóa chất",
+      "so_hieu": "113/2017/NĐ-CP",
+      "co_quan_ban_hanh": "Chính phủ",
+      "ngay_ban_hanh": "2017-10-09",
+      "ngay_hieu_luc": "2017-12-01",
+      "linh_vuc": ["hoa_chat"],
+      "tom_tat": {
+        "vi": "Quy định điều kiện hoạt động sản xuất, kinh doanh hóa chất, danh mục hóa chất có điều kiện và hóa chất hạn chế sản xuất kinh doanh.",
+        "ko": "화학물질 생산·유통 활동 조건, 조건부 화학물질 목록 및 생산·유통 제한 화학물질을 규정한다.",
+        "en": "Specifies conditions for chemical production and trading activities, lists of conditional chemicals and chemicals with restricted production or trading."
+      },
+      "anh_huong_vendor": {
+        "vi": "Vendor kinh doanh hóa chất trong danh mục có điều kiện phải có giấy chứng nhận đủ điều kiện lưu trữ, kinh doanh.",
+        "ko": "조건부 목록의 화학물질을 유통하는 공급업체는 보관·유통 자격증명서를 보유해야 한다.",
+        "en": "Vendors trading chemicals on the conditional list must hold certificates qualifying them for storage and trading."
+      },
+      "link_goc": "https://vanban.chinhphu.vn/?pageid=27160&id=310548",
+      "ngay_thu_thap": "2026-12-16"
+    }
+  ]
+}

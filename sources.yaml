@@ -1,0 +1,170 @@
+# =============================================================================
+# sources.yaml - Nguồn dữ liệu cho EHS Legal & Incident Monitor
+# Tạo tự động từ file "Link mã nguồn mở.docx" (đã kiểm tra HTTP + robots.txt)
+# Ngày kiểm tra: 2026-12-16
+#
+# Quy ước:
+#   loai:  rss | html_list | khong_dung (tham khảo, không thu thập)
+#   nhom:  legal (văn bản pháp luật) | trends (xu hướng EHS) |
+#          accidents (tai nạn lao động) | incidents (sự cố môi trường & cháy nổ)
+#           (một nguồn có thể thuộc nhiều nhóm)
+#   selector: CSS selector của danh sách bài viết - XÁC ĐỊNH KHI LÀM SCRAPER
+#   ghi_chu: trạng thái kiểm tra ngày 2026-12-16
+# =============================================================================
+
+nguon:
+
+  # ---------------------------------------------------------------- VIỆT NAM
+  - ten: "Công báo điện tử - Chính phủ"
+    url: "https://congbao.chinhphu.vn/"
+    loai: rss
+    rss_url: "https://congbao.chinhphu.vn/home.rss"
+    nhom: [legal]
+    selector: "TBD khi làm scraper"
+    ghi_chu: "HTTP 200, RSS home.rss hợp lệ NHƯNG TRỐNG 0 item từ phía site (16/12/2026) - chờ quyết định phương án thay thế"
+
+  - ten: "Cổng thông tin điện tử Chính phủ - Văn bản"
+    url: "https://vanban.chinhphu.vn/"
+    loai: html_list
+    nhom: [legal, trends]
+    selector: "TBD khi làm scraper"
+    ghi_chu: "HTTP 200, robots cho phép"
+
+  - ten: "Cục Môi trường (VEA - Bộ NN&MT)"
+    url: "https://vea.mae.gov.vn/"
+    loai: html_list
+    nhom: [legal, incidents, trends]
+    selector: "TBD khi làm scraper"
+    ghi_chu: "HTTP 200 (redirect về dấu /), robots không chặn"
+
+  - ten: "Cục Hóa chất - Bộ Công Thương"
+    url: "https://www.cuchoachat.gov.vn/"
+    loai: html_list
+    nhom: [legal, trends]
+    selector: "TBD khi làm scraper"
+    ghi_chu: "HTTP 200, robots cho phép"
+
+  - ten: "Bộ Xây dựng - Cổng thông tin điện tử"
+    url: "https://moc.gov.vn/vn/Pages/Trangchu.aspx"
+    loai: html_list
+    nhom: [legal]
+    selector: "TBD khi làm scraper"
+    ghi_chu: "LỖI ĐÃ XÁC MINH 16/12/2026: lỗi SSL khi truy cập bằng client Python - scraper sẽ bỏ qua, ghi errors.flag"
+
+  - ten: "Bộ Công an - Tin PCCC và CNCH (tag 45)"
+    url: "https://www.bocongan.gov.vn/tag/45"
+    loai: html_list
+    nhom: [incidents, accidents, legal]
+    selector: "TBD khi làm scraper"
+    ghi_chu: "HTTP 200, robots cho phép"
+
+  - ten: "Tổng Liên đoàn Lao động VN - Thông tin an toàn lao động"
+    url: "https://atld.bando.com.vn/"
+    loai: html_list
+    nhom: [accidents, trends]
+    selector: "TBD khi làm scraper"
+    ghi_chu: "HTTP 200 nhưng chứng chỉ SSL không hợp lệ - scraper cần tắt verify cho domain này"
+
+  # --------------------------------------------------------- QUỐC TẾ (EHS)
+  - ten: "ILO - Safety and Health at Work"
+    url: "https://www.ilo.org/topics-and-sectors/safety-and-health-work"
+    loai: html_list
+    nhom: [trends, accidents]
+    selector: "TBD khi làm scraper"
+    ghi_chu: "LỖI ĐÃ XÁC MINH 16/12/2026: robots.txt CHẶN bot - scraper sẽ bỏ qua, ghi errors.flag, nguồn khác vẫn chạy"
+
+  - ten: "OSHA (Mỹ)"
+    url: "https://www.osha.gov/"
+    loai: html_list
+    nhom: [trends, accidents]
+    selector: "TBD khi làm scraper"
+    ghi_chu: "LỖI ĐÃ XÁC MINH 16/12/2026: robots.txt CHẶN bot - scraper sẽ bỏ qua, ghi errors.flag, nguồn khác vẫn chạy"
+
+  - ten: "EPA (Mỹ)"
+    url: "https://www.epa.gov/"
+    loai: html_list
+    nhom: [trends, incidents]
+    selector: "TBD khi làm scraper"
+    ghi_chu: "HTTP 200, robots cho phép"
+
+  - ten: "USFA - U.S. Fire Administration (thống kê cháy)"
+    url: "https://www.usfa.fema.gov/"
+    loai: html_list
+    nhom: [incidents, trends]
+    selector: "TBD khi làm scraper"
+    ghi_chu: "HTTP 200, robots không có luật chặn User-agent *"
+
+  - ten: "UNFCCC - Biến đổi khí hậu, NDC"
+    url: "https://unfccc.int/"
+    loai: html_list
+    nhom: [trends]
+    selector: "TBD khi làm scraper"
+    ghi_chu: "LỖI ĐÃ XÁC MINH 16/12/2026: trang JS-render, HTTP 200 nhưng 0 mục với client tĩnh - scraper sẽ bỏ qua, nguồn khác vẫn chạy"
+
+  - ten: "GHG Protocol"
+    url: "https://ghgprotocol.org/"
+    loai: html_list
+    nhom: [trends]
+    selector: "TBD khi làm scraper"
+    ghi_chu: "LỖI ĐÃ XÁC MINH 16/12/2026: lỗi SSL khi truy cập bằng client Python - scraper sẽ bỏ qua, ghi errors.flag"
+
+  - ten: "GRI - Tiêu chuẩn báo cáo bền vững"
+    url: "https://www.globalreporting.org/"
+    loai: html_list
+    nhom: [trends]
+    selector: "TBD khi làm scraper"
+    ghi_chu: "LỖI ĐÃ XÁC MINH 16/12/2026: lỗi SSL khi truy cập bằng client Python - scraper sẽ bỏ qua, ghi errors.flag"
+
+  - ten: "WRI - Tài nguyên khí hậu, bền vững"
+    url: "https://www.wri.org/"
+    loai: html_list
+    nhom: [trends]
+    selector: "TBD khi làm scraper"
+    ghi_chu: "LỖI ĐÃ XÁC MINH 16/12/2026: lỗi SSL khi truy cập bằng client Python - scraper sẽ bỏ qua, ghi errors.flag"
+
+# =============================================================================
+# NGUỒN THAM KHẢO - KHÔNG THU THẬP TỰ ĐỘNG (không có danh sách tin mới phù hợp)
+# =============================================================================
+  - ten: "Cơ sở dữ liệu tiêu chuẩn quốc gia (NQI)"
+    url: "https://nqi.gov.vn/"
+    loai: khong_dung
+    nhom: []
+    ghi_chu: "HTTP 200 nhưng là CSDL tra cứu tiêu chuẩn, không có danh sách cập nhật tin - chỉ dùng tra cứu tay"
+
+  - ten: "Viện Tiêu chuẩn Chất lượng Việt Nam (VSQI)"
+    url: "https://tieuchuan.vsqi.gov.vn/"
+    loai: khong_dung
+    nhom: []
+    ghi_chu: "HTTP 200 nhưng là CSDL tiêu chuẩn, không có danh sách tin - chỉ dùng tra cứu tay"
+
+# =============================================================================
+# NGUỒN BỊ LOẠI - KHÔNG ĐƯA VÀO HỆ THỐNG (xem báo cáo gửi người quản lý)
+# Bị loại: motcua.mae.gov.vn (timeout), thuvienphapluat.vn (captcha),
+#          cdc.gov/niosh x2 (403), echa.europa.eu (403 WAF),
+#          pubchem.ncbi.nlm.nih.gov (robots cấm), unep.org (robots cấm),
+#          fema.gov (robots cấm), osha.europa.eu (connection reset)
+# =============================================================================
+
+# Từ khóa lọc nội dung (tiêu đề bài viết phải chứa ít nhất 1 từ khóa)
+tu_khoa_loc:
+  - "môi trường"
+  - "an toàn"
+  - "hoá chất"
+  - "hóa chất"
+  - "phòng cháy"
+  - "chữa cháy"
+  - "PCCC"
+  - "chất thải"
+  - "khí thải"
+  - "nước thải"
+  - "tai nạn"
+  - "sự cố"
+  - "vệ sinh lao động"
+  - "chemical"
+  - "environment"
+  - "safety"
+  - "fire"
+  - "waste"
+  - "emission"
+  - "accident"
+  - "incident"

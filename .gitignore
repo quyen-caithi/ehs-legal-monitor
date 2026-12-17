@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Khóa / môi trường - TUYỆT ĐỐI không commit API key
+.env
+*.key
+
+# Node / wrangler
+node_modules/
+.wrangler/
+
+# Log cục bộ
+scraper/scraper.log
+
+# Flag nguồn lỗi (tạo tự động mỗi lần chạy, không đưa lên repo)
+scraper/errors.flag
+
+# File tạm
+*.tmp
+
+# Tài liệu nội bộ - chỉ giữ trên máy, KHÔNG đưa lên GitHub
+*.docx
